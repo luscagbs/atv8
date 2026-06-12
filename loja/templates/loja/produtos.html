@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>{{ titulo }}</title>
+</head>
+
+<body>
+
+
+<h1>{{ loja }}</h1>
+
+<h2>{{ titulo }}</h2>
+
+
+<ul>
+
+{% for produto in produtos %}
+
+<li>
+
+{{ produto.nome }}
+
+- R$ {{ produto.preco }}
+
+
+{% if produto.preco < 50 %}
+
+<strong>
+Promo!
+</strong>
+
+{% endif %}
+
+</li>
+
+
+{% endfor %}
+
+</ul>
+
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sobre nós</title>
+</head>
+
+<body>
+
+<h1>{{ loja }}</h1>
+
+<p>
+Ano de fundação: {{ fundacao }}
+</p>
+
+
+<h2>Serviços oferecidos:</h2>
+
+<ul>
+
+{% for servico in servicos %}
+
+    <li>{{ servico }}</li>
+
+{% endfor %}
+
+</ul>
+
+
+</body>
+</html>
